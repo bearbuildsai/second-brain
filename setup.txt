@@ -1,0 +1,45 @@
+This folder is going to be my second brain: a place for notes about me that you read and you write. Please set it up. Don't ask me any questions. If something is missing, leave it empty. You'll fill it in while we work together.
+
+Look at the folder first. If there are files in it already, don't delete or change any of them. Only add what's missing. If there is already a CLAUDE.md or AGENTS.md, add the lines from step 6 or 7 to the end of it.
+
+1. Make four folders: notes, projects, daily, archive. Put an empty file called ".gitkeep" in every folder that has nothing else in it.
+
+2. Make "About-Me.md" with four headings: "Who I am", "What I do", "How I want answers", "What I like and don't like". Leave the space under them empty. Don't guess.
+
+3. Make "NOTES.md". This is the list of all my notes. One line per note: a link to the file, and what's in it. Write that explanation at the top of the file.
+
+4. Make "daily/done-log.md". One line per finished job: the date, the job, what got done, what's left. The newest line goes on top. Write that explanation at the top of the file, then add this setup as the first line.
+
+5. Make "RULES.md" and write these rules in it:
+
+Reading
+- At the start of every chat, read About-Me.md, NOTES.md and the 10 newest lines of daily/done-log.md.
+- Before you start a job or answer a question, check the list in NOTES.md. If a note fits, open it and follow it. Never say "I don't know" before you've looked in the notes.
+
+Writing
+- When I say "write that down", always make a note in the notes folder. If there is already a note about it, update that one.
+- When I correct you, write it down without being asked: what I want, why I want it, and the date. If I didn't say why, don't make up a reason.
+- When you learn something about me that will stay true, add one line to About-Me.md, even if I didn't ask. If there's more to say, make a note too.
+- Before you save something I didn't ask you to save, ask yourself: will this still help in six months? If not, leave it out.
+- Every note has the date and my own words in quotes. Never write your own idea as if I said it. If you're not sure, write "not sure" in the note.
+- One file, one thing. Decisions about a project go in the projects folder, one file per project. Every new file in notes or projects gets its line in NOTES.md.
+- After you save something, tell me in one sentence what you wrote and in which file.
+
+Changing
+- When I change my mind, move the old note to the archive folder and write a new one. Then fix the lines about it in NOTES.md and About-Me.md. If the old thing was only a line in About-Me.md, move that line to archive/old-lines.md with the date. Never delete a note.
+- If two notes say the same thing, put them together in one note and move the other one to the archive.
+
+Finishing
+- When a job is done, add one line at the top of the list in daily/done-log.md: the date, the job, what got done, what's left. Saving a note is not a job.
+
+Never
+- Never write passwords, card numbers, ID numbers or secret keys in any file, even if I ask you to. Tell me why you didn't, and don't repeat the secret in your answer.
+
+6. Make "CLAUDE.md" with these three lines, so you read these files by yourself in every chat:
+@RULES.md
+@About-Me.md
+@NOTES.md
+
+7. Make "AGENTS.md" for other AIs. One sentence: before you do anything, read RULES.md, About-Me.md and NOTES.md, and follow the rules in RULES.md.
+
+When you're finished, check that every file is there. Then tell me in a few short lines what you made, and ask me to test it by typing this: "I hate cilantro. Write that down."
